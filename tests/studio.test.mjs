@@ -35,3 +35,14 @@ test('a downloaded brief includes all entered content as plain text', () => {
   assert.ok(output.indexOf('Find the keys') < output.indexOf('One button'));
   assert.doesNotMatch(output, /undefined|\[object Object\]/);
 });
+
+test('an edit preserves fields most recently saved by another tab', () => {
+  const current = JSON.stringify({ version: 1, fields: { ...empty, need: 'Find the keys' } });
+  const merged = notebook.mergeNotebookEdits(current, { workaround: 'Check the pockets' });
+  assert.deepEqual(merged, { ...empty, need: 'Find the keys', workaround: 'Check the pockets' });
+});
+
+test('editing after another tab clears cannot restore its old fields', () => {
+  const merged = notebook.mergeNotebookEdits(null, { result: 'A fresh idea' });
+  assert.deepEqual(merged, { ...empty, result: 'A fresh idea' });
+});

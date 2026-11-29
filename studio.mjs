@@ -1,4 +1,4 @@
-import { parseNotebook, formatNotebook, notebookFields } from './studio-notebook.mjs';
+import { parseNotebook, mergeNotebookEdits, formatNotebook, notebookFields } from './studio-notebook.mjs';
 
 const workbench = document.querySelector('.light-workbench');
 const brightness = document.querySelector('#studio-brightness');
@@ -63,11 +63,17 @@ const clear = document.querySelector('.notebook-clear');
 const confirmation = document.querySelector('.notebook-confirm');
 const storageKey = 'vh-studio-notebook-v1';
 const inputs = Object.fromEntries(notebookFields.map(key => [key, form.elements.namedItem(key)]));
+let pendingEdits = {};
 let storageAvailable = true;
 let saved;
 try { saved = localStorage.getItem(storageKey); } catch { storageAvailable = false; }
 const restored = parseNotebook(saved);
-notebookFields.forEach(key => { inputs[key].value = restored[key]; });
+function applyNotebook(fields) {
+  notebookFields.forEach(key => {
+    if (inputs[key].value !== fields[key]) inputs[key].value = fields[key];
+  });
+}
+applyNotebook(restored);
 form.querySelector('fieldset').disabled = false;
 form.addEventListener('submit', event => event.preventDefault());
 const readFields = () => Object.fromEntries(notebookFields.map(key => [key, inputs[key].value]));
@@ -80,15 +86,32 @@ function updateNotebookActions() {
 function updateSaveStatus(hasText) {
   noteStatus.textContent = !storageAvailable ? 'Browser storage is unavailable. Download your idea before leaving.' : hasText ? 'Saved in this browser. Nothing is sent to v/h.' : 'Your notebook is empty.';
 }
-form.addEventListener('input', () => {
+form.addEventListener('input', event => {
+  if (!notebookFields.includes(event.target.name)) return;
+  pendingEdits[event.target.name] = event.target.value;
   confirmation.hidden = true;
   try {
-    localStorage.setItem(storageKey, JSON.stringify({ version: 1, fields: readFields() }));
+    const fields = mergeNotebookEdits(localStorage.getItem(storageKey), pendingEdits);
+    localStorage.setItem(storageKey, JSON.stringify({ version: 1, fields }));
+    pendingEdits = {};
+    applyNotebook(fields);
     storageAvailable = true;
   } catch { storageAvailable = false; }
   updateSaveStatus(updateNotebookActions());
 });
 updateSaveStatus(updateNotebookActions());
+
+window.addEventListener('storage', event => {
+  if (event.key !== storageKey && event.key !== null) return;
+  try {
+    if (event.storageArea !== localStorage) return;
+    // Read the latest draft rather than an event queued before a newer edit.
+    applyNotebook(mergeNotebookEdits(localStorage.getItem(storageKey), pendingEdits));
+    confirmation.hidden = true;
+    storageAvailable = true;
+  } catch { storageAvailable = false; }
+  updateSaveStatus(updateNotebookActions());
+});
 
 download.addEventListener('click', () => {
   const url = URL.createObjectURL(new Blob([formatNotebook(readFields())], { type: 'text/plain;charset=utf-8' }));
@@ -106,15 +129,17 @@ clear.addEventListener('click', () => {
 });
 document.querySelector('[data-cancel-clear]').addEventListener('click', () => { confirmation.hidden = true; clear.focus(); });
 document.querySelector('[data-confirm-clear]').addEventListener('click', () => {
+  let savedCopyCleared = true;
   try {
     localStorage.removeItem(storageKey);
   } catch {
-    noteStatus.textContent = 'The saved copy could not be cleared. Your notes are still here.';
-    return;
+    savedCopyCleared = false;
+    storageAvailable = false;
   }
+  pendingEdits = {};
   notebookFields.forEach(key => { inputs[key].value = ''; });
   confirmation.hidden = true;
   updateNotebookActions();
-  noteStatus.textContent = 'Notebook cleared.';
+  noteStatus.textContent = savedCopyCleared ? 'Notebook cleared.' : 'Cleared here. Browser storage is unavailable, so a previously saved copy may remain.';
   inputs.need.focus();
 });
