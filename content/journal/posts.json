@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-11-29-start-with-the-result",
+    "slug": "2026-11-29-start-with-the-result",
+    "title": "Start with the useful result",
+    "body": "Write the useful result before drawing the object.\n\nA first sketch can start with four short notes: the recurring need, the current workaround, a familiar control and the result someone wants.\n\nKeep the result unchanged while you sketch different ways to achieve it. As a design exercise, \"find what I need without emptying the drawer\" gives you a result to compare a divider, a label or a new mechanism against. If a simple divider solves the problem, extra computing has no job to do.\n\nFor v/h, a new device has to improve the routine enough to justify its space, cost and upkeep. Naming the result first gives us a reason to simplify a design or stop pursuing it.\n\nWe've opened v/h Studio with an interactive light study, a collection of ideas and films, and a notebook built around those four prompts. You can keep notes in your browser and download them. They are not sent to v/h.\n\nThe lamp study is an illustration with exploratory controls and finishes. No physical prototype has been built or tested.\n\nExplore the Studio: https://vh.do/studio/",
+    "date": "2026-11-29",
+    "format": "text",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7532853168922275840/",
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-11-29-start-with-the-result/2026-11-29-start-with-the-result-studio-preview.png",
+        "alt": "Illustrated concept views of the v/h table lamp, with a broad ivory shade, slender stem, round base and physical button. This is a design illustration, not a photograph of a built prototype."
+      }
+    ],
+    "linkPreview": {
+      "title": "Studio | v/h",
+      "url": "https://vh.do/studio/"
+    }
+  },
+  {
     "id": "2026-11-27-better-than-a-timer",
     "slug": "2026-11-27-better-than-a-timer",
     "title": "Learning should reduce corrections",
