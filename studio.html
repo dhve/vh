@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" data-page="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ed">
+  <title>Studio | v/h</title>
+  <meta name="description" content="A creative space for v/h. Try a light study, explore objects and interactions, and sketch an idea for something useful.">
+  <link rel="canonical" href="https://vh.do/studio/">
+  <meta property="og:title" content="Studio | v/h">
+  <meta property="og:description" content="Experiments with everyday objects, familiar controls and useful ideas. Explore the v/h Studio.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vh.do/studio/">
+  <meta property="og:image" content="https://vh.do/assets/preorder/lamp-design-study.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/neuemontreal-regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="studio.css">
+  <script src="site.js" defer></script>
+  <script type="module" src="navigation.mjs"></script>
+  <script type="module" src="studio.mjs"></script>
+</head>
+<body id="top" class="studio-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./" aria-label="v/h home">v/h</a>
+    <p class="header-descriptor">Technology for<br>everyday life.</p>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Menu <span aria-hidden="true">+</span></button>
+    <nav id="navigation" class="navigation" aria-label="Main navigation">
+      <a href="idea/">The idea</a><a href="lamp/">The lamp</a><a href="studio/" aria-current="page">Studio</a><a href="philosophy/">Our philosophy</a><a href="team/">Team</a><a href="journal/">Journal</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="studio-intro wrap" aria-labelledby="studio-title">
+      <div><p class="studio-label"><span class="studio-slash" aria-hidden="true">/</span> The creative side of v/h</p><h1 id="studio-title">Studio<span>.</span></h1></div>
+      <div class="studio-intro-copy"><p>A place to try things.</p><p>Objects, interactions and ideas for everyday life. Take a look around, change a few things, or start a sketch of your own.</p><nav class="studio-jumps" aria-label="On this page"><a href="studio/#workbench">Workbench</a><a href="studio/#studies">Studies</a><a href="studio/#notebook">Notebook</a></nav></div>
+    </section>
+
+    <section class="studio-workbench wrap" id="workbench" aria-labelledby="workbench-title">
+      <div class="studio-section-line"><h2 id="workbench-title">On the workbench</h2><p>Light, material, atmosphere.</p></div>
+      <div class="light-workbench" data-scene="evening" data-powered="true" data-finish="ivory">
+        <div class="light-stage">
+          <div class="stage-label"><span>Light study</span><span>Interactive sketch</span></div>
+          <svg class="lamp-illustration" viewBox="0 0 960 640" role="img" aria-labelledby="lamp-sketch-title lamp-sketch-desc">
+            <title id="lamp-sketch-title">A table lamp in warm evening light</title>
+            <desc id="lamp-sketch-desc">An illustrated lamp with a broad shade, slender stem and round base. Use the controls to explore the light and finish.</desc>
+            <defs>
+              <radialGradient id="room-glow"><stop stop-color="var(--light-color)" stop-opacity=".31"/><stop offset="1" stop-color="var(--light-color)" stop-opacity="0"/></radialGradient>
+              <radialGradient id="table-glow"><stop stop-color="var(--light-color)" stop-opacity=".58"/><stop offset="1" stop-color="var(--light-color)" stop-opacity="0"/></radialGradient>
+              <linearGradient id="shade-finish" x1="0" x2="1"><stop stop-color="var(--finish-shadow)"/><stop offset=".32" stop-color="var(--finish-light)"/><stop offset=".58" stop-color="var(--finish-base)"/><stop offset="1" stop-color="var(--finish-shadow)"/></linearGradient>
+              <linearGradient id="stem-finish" x1="0" x2="1"><stop stop-color="var(--finish-shadow)"/><stop offset=".45" stop-color="var(--finish-light)"/><stop offset=".7" stop-color="var(--finish-base)"/><stop offset="1" stop-color="var(--finish-shadow)"/></linearGradient>
+              <linearGradient id="table-surface" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--table-top)"/><stop offset="1" stop-color="var(--table-bottom)"/></linearGradient>
+              <linearGradient id="shade-sheen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".25"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+              <filter id="soft-shadow"><feGaussianBlur stdDeviation="12"/></filter>
+            </defs>
+            <ellipse class="room-aura" cx="480" cy="250" rx="400" ry="300" fill="url(#room-glow)"/>
+            <path d="M0 465 Q480 395 960 465 V640 H0Z" fill="url(#table-surface)"/>
+            <path d="M0 465 Q480 395 960 465" fill="none" stroke="var(--table-edge)" stroke-width="1"/>
+            <ellipse class="table-aura" cx="480" cy="466" rx="330" ry="106" fill="url(#table-glow)"/>
+            <ellipse cx="495" cy="526" rx="143" ry="24" fill="#000" opacity=".24" filter="url(#soft-shadow)"/>
+            <path d="M378 507 Q480 480 582 507 L582 520 Q480 548 378 520Z" fill="var(--finish-shadow)"/>
+            <ellipse cx="480" cy="506" rx="102" ry="24" fill="url(#shade-finish)"/>
+            <ellipse cx="480" cy="505" rx="100" ry="23" fill="url(#shade-sheen)"/>
+            <rect x="471" y="237" width="18" height="267" rx="7" fill="url(#stem-finish)"/>
+            <path d="M442 145 Q480 133 518 145 L667 258 Q480 282 293 258Z" fill="url(#shade-finish)"/>
+            <path d="M442 145 Q480 133 518 145 L667 258 Q480 282 293 258Z" fill="url(#shade-sheen)"/>
+            <ellipse cx="480" cy="258" rx="187" ry="23" fill="var(--finish-shadow)"/>
+            <ellipse class="lamp-diffuser" cx="480" cy="258" rx="174" ry="16" fill="var(--light-color)"/>
+            <path d="M296 254 Q480 278 664 254" fill="none" stroke="var(--finish-light)" stroke-opacity=".7" stroke-width="2"/>
+            <ellipse cx="530" cy="510" rx="13" ry="5" fill="var(--finish-shadow)"/>
+            <ellipse cx="530" cy="508" rx="12" ry="4" fill="var(--finish-base)" stroke="var(--finish-light)" stroke-width=".7"/>
+          </svg>
+          <div class="stage-bottom"><p id="light-description">Ivory finish. Warm light. Evening scene.</p><button class="lamp-switch" type="button" aria-label="Lamp power" aria-pressed="true" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8M7 6a8 8 0 1 0 10 0"/></svg><span data-power-label>On</span></button></div>
+        </div>
+        <div class="light-controls">
+          <p class="studio-label">Try the idea</p><h3>Make yourself <br>comfortable.</h3>
+          <p class="control-intro">Change the light and finish. Use the switch whenever you like.</p>
+          <fieldset disabled data-workbench-controls>
+            <legend class="sr-only">Light study controls</legend>
+            <div class="studio-control"><label for="studio-scene">Scene</label><div class="studio-select"><select id="studio-scene"><option value="evening">Evening</option><option value="reading">Reading</option><option value="daylight">Daylight</option></select></div></div>
+            <div class="studio-control"><label for="studio-brightness">Brightness <output for="studio-brightness" id="brightness-value">65%</output></label><input type="range" id="studio-brightness" min="0" max="100" value="65" step="1"><div class="range-labels" aria-hidden="true"><span>Low</span><span>Bright</span></div></div>
+            <div class="studio-control"><span id="tone-label">Light tone</span><div class="studio-segments" role="group" aria-labelledby="tone-label"><button type="button" data-tone="warm" aria-pressed="true">Warm</button><button type="button" data-tone="soft" aria-pressed="false">Soft</button><button type="button" data-tone="neutral" aria-pressed="false">Neutral</button></div></div>
+            <div class="studio-control"><span id="finish-label">Finish</span><div class="finish-options" role="group" aria-labelledby="finish-label"><button type="button" data-finish="ivory" aria-pressed="true"><i class="swatch swatch-ivory" aria-hidden="true"></i>Ivory</button><button type="button" data-finish="charcoal" aria-pressed="false"><i class="swatch swatch-charcoal" aria-hidden="true"></i>Charcoal</button><button type="button" data-finish="oxide" aria-pressed="false"><i class="swatch swatch-oxide" aria-hidden="true"></i>Oxide</button></div></div>
+          </fieldset>
+          <button class="studio-reset" type="button" data-reset-light disabled>Reset the study</button>
+        </div>
+      </div>
+      <div class="workbench-caption"><p>A visual experiment with the lamp idea. These controls and finishes are explorations, not confirmed product features. No physical prototype has been built or tested.</p><a href="lamp/">Explore the lamp</a></div>
+      <noscript><p class="studio-nojs">Enable JavaScript to adjust the sketch. All studies and their source pages remain available below.</p></noscript>
+    </section>
+
+    <section id="studies" class="studio-studies wrap" aria-labelledby="studies-title">
+      <div class="studio-section-heading"><div><p class="studio-label"><span class="studio-slash" aria-hidden="true">/</span> The collection</p><h2 id="studies-title">Things we're<br>thinking about.</h2></div><p>Some ideas start with a shape.<br>Others start with a small frustration.<br>Here is a selection to explore.</p></div>
+      <div class="study-toolbar"><div class="study-filters" role="group" aria-label="Filter studies" hidden><button type="button" data-filter="all" aria-pressed="true">All studies</button><button type="button" data-filter="objects" aria-pressed="false">Objects</button><button type="button" data-filter="interactions" aria-pressed="false">Interactions</button><button type="button" data-filter="films" aria-pressed="false">Films</button></div><p class="study-count" role="status" aria-live="polite">6 studies</p></div>
+      <div class="study-grid">
+        <article class="study-card study-form" data-category="objects"><a class="study-link" href="lamp/"><div class="study-media"><img src="assets/preorder/lamp-design-study.png" alt="Illustrated form study of the proposed v/h lamp, with views of its shade, base and single button." width="1536" height="1024" loading="lazy"><span class="study-tag">Form study</span></div><div class="study-meta"><span>Objects</span><span>In development</span></div><h3>A familiar place for light.</h3><p>A table lamp, a single switch, and the question of what it could take care of for you.</p></a></article>
+        <article class="study-card study-response" data-category="interactions"><a class="study-link" href="journal/2026-11-09-one-request/"><div class="study-media response-art" aria-hidden="true"><span class="response-label">A press needs a response.</span><div class="response-button"><span></span></div><span class="response-receipt"><i></i>Request received</span><span class="study-tag">Interaction study</span></div><div class="study-meta"><span>Interactions</span><span>Design requirement</span></div><h3>One press should be enough.</h3><p>A small acknowledgement can make a familiar control easier to trust.</p></a></article>
+        <article class="study-card study-film" data-category="films"><a class="study-link" href="lamp/film/"><div class="study-media film-art"><img src="assets/preorder/vh-lamp-film-poster.jpg" alt="A still from the animated v/h lamp concept film." loading="lazy"><span class="film-play" aria-hidden="true"></span><span class="study-tag">Concept film</span></div><div class="study-meta"><span>Films</span><span>Animation</span></div><h3>An evening, with less to do.</h3><p>A short illustration of the experience we're working toward. It does not show a working lamp.</p></a></article>
+        <article class="study-card study-feedback" data-category="interactions"><a class="study-link" href="journal/2026-11-11-clear-without-color/"><div class="study-media feedback-art" aria-hidden="true"><div class="feedback-ticket"><span class="feedback-check">✓</span><strong>Done.</strong><span>Ready to remove.</span></div><span class="study-tag">Feedback study</span></div><div class="study-meta"><span>Interactions</span><span>Design requirement</span></div><h3>Clear at a glance.</h3><p>Color can help, but the result and the next step should be understandable without it.</p></a></article>
+        <article class="study-card study-favourite" data-category="films"><a class="study-link" href="journal/2026-10-20-keep-the-favourite-film/"><div class="study-media film-art"><img src="assets/journal/2026-10-20-keep-the-favourite-film/cover.jpg" alt="Cover of the v/h concept film Keep the favourite." loading="lazy"><span class="film-play" aria-hidden="true"></span><span class="study-tag">Concept film</span></div><div class="study-meta"><span>Films</span><span>Life with v/h</span></div><h3>Keep the favourite.</h3><p>A film about everyday usefulness. An imagined scene, not a product demonstration.</p></a></article>
+        <article class="study-card study-routine" data-category="interactions"><a class="study-link" href="journal/2026-11-27-better-than-a-timer/"><div class="study-media routine-art" aria-hidden="true"><span class="routine-note">Tonight can<br>be different.</span><div class="routine-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="study-tag">Behavior study</span></div><div class="study-meta"><span>Interactions</span><span>Proposed comparison</span></div><h3>Leave room for a later evening.</h3><p>Learning should mean fewer corrections than an ordinary switch or a timer.</p></a></article>
+      </div>
+      <div class="study-archive"><p>The notes behind the studies.</p><a href="journal/">Browse the journal</a></div>
+    </section>
+
+    <section id="notebook" class="studio-notebook" aria-labelledby="notebook-title">
+      <div class="wrap notebook-layout">
+        <div class="notebook-intro"><p class="studio-label"><span class="studio-slash" aria-hidden="true">/</span> Your notebook</p><h2 id="notebook-title">Start with an<br>ordinary day.</h2><p>Think of something you do again and again. What would make it easier?</p><p>Use these prompts to sketch an idea. Your notes stay in this browser and are not sent to v/h. Download a copy to keep.</p><a href="philosophy/">The thinking behind v/h</a></div>
+        <form class="notebook-form" aria-label="Idea notebook">
+          <fieldset disabled data-notebook-fields><legend class="sr-only">Sketch a useful object</legend>
+            <label for="note-need"><span>The recurring need</span><textarea id="note-need" name="need" rows="3" maxlength="2000" placeholder="What keeps needing your attention?"></textarea></label>
+            <label for="note-workaround"><span>The current workaround</span><textarea id="note-workaround" name="workaround" rows="3" maxlength="2000" placeholder="How do you handle it today?"></textarea></label>
+            <label for="note-control"><span>The familiar control</span><textarea id="note-control" name="control" rows="3" maxlength="2000" placeholder="What would you want to press, turn or pick up?"></textarea></label>
+            <label for="note-result"><span>The useful result</span><textarea id="note-result" name="result" rows="3" maxlength="2000" placeholder="What would be better, with less effort from you?"></textarea></label>
+          </fieldset>
+          <div class="notebook-actions"><button type="button" class="notebook-download" disabled>Download your idea</button><button type="button" class="notebook-clear" disabled>Clear notebook</button></div>
+          <div class="notebook-confirm" hidden><p>Clear the notes saved in this browser?</p><button type="button" data-confirm-clear>Yes, clear notes</button><button type="button" data-cancel-clear>Keep writing</button></div>
+          <p class="notebook-status" role="status" aria-live="polite">Your notebook is empty.</p>
+          <noscript><p>Enable JavaScript to use the notebook and download your idea.</p></noscript>
+        </form>
+      </div>
+    </section>
+    <section class="studio-ending wrap"><p class="studio-label">The standard for every idea</p><p>Useful in everyday life.<br>Simple to use and own.</p><a href="philosophy/">Read our philosophy</a></section>
+  </main>
+  <footer class="site-footer article-footer wrap"><div class="footer-top"><p>Everyday consumer technology.</p><a href="studio/">Back to top</a></div><div class="footer-brand" aria-label="v/h">v/h<span class="footer-thought">Useful enough<br>to need.<br>Simple enough<br>to just use.</span></div><div class="footer-bottom label"><span>© v/h</span><span>Made to be useful.</span><a href="journal/">Journal</a></div></footer>
+</body>
+</html>

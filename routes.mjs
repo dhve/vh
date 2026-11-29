@@ -24,6 +24,11 @@ export const pages = {
     path: 'privacy/',
     sections: [],
   },
+  studio: {
+    source: 'studio.html',
+    path: 'studio/',
+    sections: [],
+  },
 };
 
 export const routes = Object.entries(pages).flatMap(([page, definition]) => [

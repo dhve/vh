@@ -4,7 +4,7 @@ document.documentElement.classList.add('js');
 
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigation');
-const mobileQuery = window.matchMedia('(max-width: 540px)');
+const mobileQuery = window.matchMedia('(max-width: 900px)');
 
 function closeMenu(returnFocus = false) {
   if (!menuButton || !navigation) return;

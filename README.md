@@ -40,6 +40,10 @@ Review the changes, inspect new media in a local preview, commit the content and
 
 The daily automation must also reconcile the journal when today's LinkedIn post already exists. Before importing, check the live company feed for any public posts added outside the automation and add verified entries to the ledger. Do not copy drafts or remove older verified entries from the ledger.
 
+## Studio
+
+The public creative sandbox lives at `/studio/`. Edit `studio.html`, `studio.css` and `studio.mjs`, then run the normal build and tests. The light workbench is an illustrative sketch, and the studies link to existing public material. The notebook uses only browser-local storage and offers a plain-text download. It does not submit ideas or personal information to a service. `studio-notebook.mjs` validates restored drafts and formats the download.
+
 ## Preview
 
 Run `python3 -m http.server 8000` from this directory and open http://localhost:8000.
