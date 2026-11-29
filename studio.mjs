@@ -84,7 +84,7 @@ function updateNotebookActions() {
   return hasText;
 }
 function updateSaveStatus(hasText) {
-  noteStatus.textContent = !storageAvailable ? 'Browser storage is unavailable. Download your idea before leaving.' : hasText ? 'Saved in this browser. Nothing is sent to v/h.' : 'Your notebook is empty.';
+  noteStatus.textContent = Object.keys(pendingEdits).length ? 'Your latest edits are not saved. Download your idea before leaving.' : !storageAvailable ? 'Browser storage is unavailable. Download your idea before leaving.' : hasText ? 'Saved in this browser. Nothing is sent to v/h.' : 'Your notebook is empty.';
 }
 form.addEventListener('input', event => {
   if (!notebookFields.includes(event.target.name)) return;
