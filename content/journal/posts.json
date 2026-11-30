@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-11-30-steady-behavior",
+    "slug": "2026-11-30-steady-behavior",
+    "title": "Steady through small changes",
+    "body": "A light should not brighten and dim with every passing shadow.\n\nImagine a light that adjusts to the brightness around it. In a design exercise, move a hand briefly across its sensor, then make the room darker and leave it that way. The first event should not start a visible adjustment. The second should lead to a useful response.\n\nWe would also test conditions that hover around the point where the device decides to act. Count unwanted reversals, time to respond to a sustained change, and corrections from the person using it. Waiting forever would fail the test too.\n\nAutomatic decisions and manual controls need different treatment. The device may need time to establish that conditions have changed; a person pressing its switch should get a prompt, clear response.\n\nFor v/h, an agent under the hood has to turn changing inputs into dependable behavior. More frequent adjustments only help when they improve the experience.\n\nOur first utility is in development. The light example is an illustrative design exercise, not a claim about a built or tested product.",
+    "date": "2026-11-30",
+    "format": "image",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7533231901923520512/",
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-11-30-steady-behavior/2026-11-30-steady-behavior.png",
+        "alt": "An ivory v/h wordmark on a charcoal poster. The headline reads Steady through small changes. Two illustrative lines compare a Brief change that returns to its starting level and a Lasting change that stays at a new level. Supporting text reads Keep the response useful. Keep the switch immediate. The footer says Illustrative design exercise. Not test results."
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-start-with-the-result",
     "slug": "2026-11-29-start-with-the-result",
     "title": "Start with the useful result",
