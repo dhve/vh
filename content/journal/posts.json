@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-01-next-owner",
+    "slug": "2026-12-01-next-owner",
+    "title": "Useful for the next owner",
+    "body": "Passing a device on should not require the first owner's phone.\n\nConsider an everyday utility that has learned a household routine. When it goes to someone else, the old routine should be easy to clear at the device. The useful capability should remain available.\n\nClearing personal settings should leave the software and any factory calibration needed for the core job intact. The action should also be distinct from ordinary use, so switching the product off cannot accidentally erase its memory.\n\nA proposed handover check would start with a device that has saved preferences. Clear them, then give it to someone new with only the product and its ordinary instructions. Keep the first owner's phone and the internet out of the process.\n\nThe next person should be able to start the core job without asking the previous owner to sign in or approve a transfer. We would also inspect stored data to confirm that the old personal settings are gone. A reset message alone is not proof.\n\nFor v/h, ownership should include being able to give the product to someone else. Our first utility is in development. The handover described here is a requirement to validate, not a tested feature.",
+    "date": "2026-12-01",
+    "format": "text",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7533568982776229889/",
+    "media": []
+  },
+  {
     "id": "2026-11-30-steady-behavior",
     "slug": "2026-11-30-steady-behavior",
     "title": "Steady through small changes",
