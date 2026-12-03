@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-03-help-without-history",
+    "slug": "2026-12-03-help-without-history",
+    "title": "Help without a household history",
+    "body": "Getting help with a device should not require sharing a history of using it.\n\nImagine a utility that stops because an input is unavailable. The owner first needs a clear explanation of what remains unfinished and a safe next step on the device.\n\nIf further help is needed, a useful report might include the failed check, installed software version and current task status. Saved routines and raw sensor recordings should be kept out by default. A request for more information should explain what is needed and why.\n\nWe would test support with a deliberately introduced fault. Give someone the short report and check whether they can identify the next step. Inspect every field for information that does not help resolve the problem.\n\nThe owner should be able to review what would be shared and choose whether to share it. Ordinary local use should not depend on agreeing to ongoing data collection.\n\nFor v/h, an agent under the hood should help explain a problem without turning support into another system the owner has to manage.\n\nOur first utility is in development. The report and checks are illustrative requirements, not capabilities demonstrated in a prototype.",
+    "date": "2026-12-03",
+    "format": "document",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534294746253381633/",
+    "media": [
+      {
+        "kind": "document",
+        "src": "assets/journal/2026-12-03-help-without-history/2026-12-03-help-without-history.pdf",
+        "alt": "Help without a household history",
+        "pages": [
+          {
+            "src": "assets/journal/2026-12-03-help-without-history/2026-12-03-help-without-history-1.jpg",
+            "alt": "Help without a household history. Page 1 of 3. Support is part of ownership Help without a household history. A useful report should explain the fault with only the facts needed to help. Illustrative requirements. First utility in development. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-03-help-without-history/2026-12-03-help-without-history-2.jpg",
+            "alt": "Help without a household history. Page 2 of 3. An illustrative service report Describe the fault. The check that failed The software installed The work left unfinished Keep saved routines and raw recordings out of the report by default. Illustrative requirements. First utility in development. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-03-help-without-history/2026-12-03-help-without-history-3.jpg",
+            "alt": "Help without a household history. Page 3 of 3. Make the next step understandable Let the owner choose what is shared. Show what would be shared. Explain why it is needed. Let the owner decline. Test whether a short report is enough to identify a useful next step. Illustrative requirements. First utility in development. vh.do"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-next-owner",
     "slug": "2026-12-01-next-owner",
     "title": "Useful for the next owner",
