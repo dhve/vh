@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-04-current-readings",
+    "slug": "2026-12-04-current-readings",
+    "title": "Make the age of a reading clear",
+    "body": "An old reading should not look like a current one.\n\nIn a design exercise, a room indicator takes a reading, then stops receiving new measurements. Its last number might still look plausible. Keeping it on screen without a clear age or unavailable state would make old information look current.\n\nThe product should make the difference understandable at a glance. A current reading, an older reading and an unavailable reading need distinct feedback on the device. The owner should not need an app to discover that the measurements have stopped.\n\nWe would interrupt the measurements while changing the surrounding conditions. Then we would check the display and any automatic response that uses the reading. A design should not keep presenting the last good value as evidence of what is happening now.\n\nRecovery needs a check too. Reconnecting a sensor should not restore a reassuring status until a fresh, valid reading supports it.\n\nFor v/h, a local model should check whether an input is still usable before relying on it. Clear feedback includes making the limits of the available information visible.\n\nOur first utility is in development, and no physical prototype has been built. The room indicator is an illustrative design exercise, not an announced product feature.",
+    "date": "2026-12-04",
+    "format": "text",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7534657606477496320/",
+    "media": []
+  },
+  {
     "id": "2026-12-03-help-without-history",
     "slug": "2026-12-03-help-without-history",
     "title": "Help without a household history",
