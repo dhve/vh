@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-05-routine-cleaning",
+    "slug": "2026-12-05-routine-cleaning",
+    "title": "Make routine cleaning straightforward",
+    "body": "Cleaning an everyday device should not require opening its electronics.\n\nConsider the area around a frequently used button. A narrow recess may give the front panel a neat outline while leaving a surface that is difficult to wipe. The shape deserves attention before the care instructions are written.\n\nA proposed design check would start with an unpowered housing mockup. Apply a visible test residue around the controls, then ask someone to clean it using the intended care instructions. Record the time, extra tools and residue left behind.\n\nIf reaching a dirty surface requires opening the electronics enclosure, the housing needs another pass. Ordinary external cleaning should be possible without asking the owner to take on a service task.\n\nLater checks should cover repeated cleaning. Labels need to remain readable, and the controls and finish need to remain usable with the specified care method. An easy first wipe is only part of the requirement.\n\nFor v/h, less effort includes looking after the object. A local agent may simplify the main task, but the housing and controls still have physical work to do.\n\nOur first utility is in development, and no physical prototype has been built. The button and housing sections are illustrative examples, not finalized product details or tested cleaning instructions.",
+    "date": "2026-12-05",
+    "format": "image",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7535037037716852736/",
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-12-05-routine-cleaning/2026-12-05-routine-cleaning.png",
+        "alt": "An ivory v/h poster with the fixed charcoal wordmark and headline Make routine care simple. Two illustrative housing sections compare a narrow recess with a broad curved edge. Red dots mark residue in the narrow recess. Supporting text reads Reach the surfaces. Keep electronics enclosed. The footer states Illustrative design exercise. Not test results."
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-current-readings",
     "slug": "2026-12-04-current-readings",
     "title": "Make the age of a reading clear",
