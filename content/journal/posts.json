@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-06-presence-without-identity",
+    "slug": "2026-12-06-presence-without-identity",
+    "title": "Presence without identity",
+    "body": "A lamp should not need to identify you to notice that you're there.\n\nPresence sensing should help the v/h lamp determine whether someone remains in the area the light serves. A name, a face profile or a recording of a conversation should not be required for that job.\n\nWe would compare candidate sensing approaches with people sitting still, changing seats and leaving the area. The useful measures are missed presence and unwanted changes to the light. Uncertain presence should keep the lamp from switching itself off.\n\nWe would also inspect what each approach collects and retains. If a less revealing input supports the required behavior just as well, we should use it. Keeping processing inside the lamp does not remove the need to limit what it gathers.\n\nA visitor should be able to use the same physical switch without being enrolled or recognized. Learning a household routine should leave ordinary lighting available to anyone in the room.\n\nNo physical prototype has been built yet. The sensing approach and its behavior still need to be built and validated.",
+    "date": "2026-12-06",
+    "format": "text",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7535424132054945794/",
+    "media": []
+  },
+  {
     "id": "2026-12-05-routine-cleaning",
     "slug": "2026-12-05-routine-cleaning",
     "title": "Make routine cleaning straightforward",
