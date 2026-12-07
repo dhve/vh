@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-07-dark-when-off",
+    "slug": "2026-12-07-dark-when-off",
+    "title": "Dark when switched off",
+    "body": "Switching a lamp off should not leave a standby glow on the wall.\n\nAn illuminated button or a pulsing status light still changes the room after the main light is off. The owner should not need to cover it with tape or find a setting on a phone.\n\nFor the v/h lamp, our requirement is that ordinary standby indicators stay dark when the light is off. Keeping local assistance available should not require a visible glow.\n\nWe would check a prototype in a dark room, from both a chair and a pillow. The inspection should include reflections from nearby surfaces and enough time to catch indicators that blink only occasionally.\n\nRoutine information should be available when someone uses the lamp and needs it. Clear feedback does not require every internal activity to have a light of its own.\n\nNo physical prototype has been built yet. The document describes a design requirement and a proposed check, not a tested result.",
+    "date": "2026-12-07",
+    "format": "document",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535713037299724289/",
+    "media": [
+      {
+        "kind": "document",
+        "src": "assets/journal/2026-12-07-dark-when-off/2026-12-07-dark-when-off.pdf",
+        "alt": "Dark when switched off",
+        "pages": [
+          {
+            "src": "assets/journal/2026-12-07-dark-when-off/2026-12-07-dark-when-off-1.jpg",
+            "alt": "Dark when switched off. Page 1 of 3. The room after the light is off Dark when switched off. Ordinary standby indicators should stay dark too. Design requirement. No physical prototype yet. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-07-dark-when-off/2026-12-07-dark-when-off-2.jpg",
+            "alt": "Dark when switched off. Page 2 of 3. A proposed inspection Inspect every source of light. Illuminated controls Status lights that blink Reflections on nearby surfaces Check from a chair and a pillow. Allow time for occasional blinks. Proposed check. No test results yet. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-07-dark-when-off/2026-12-07-dark-when-off-3.jpg",
+            "alt": "Dark when switched off. Page 3 of 3. Make feedback useful Routine status can wait for use. Make the information available at the lamp when it is needed. Local assistance should not need a visible standby glow. Design requirement. No physical prototype yet. vh.do"
+          }
+        ]
+      }
+    ],
+    "publishedAt": "2026-12-07T14:33:14.322Z"
+  },
+  {
     "id": "2026-12-06-presence-without-identity",
     "slug": "2026-12-06-presence-without-identity",
     "title": "Presence without identity",
