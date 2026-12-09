@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-09-local-context",
+    "slug": "2026-12-09-local-context",
+    "title": "The limits of a local light reading",
+    "body": "Less light near a lamp does not mean every light in the house is off.\n\nSomeone could close a door between the lamp and a lit hallway. The area around the lamp could become darker while another room stays bright. A local light reading cannot establish what happened beyond the door.\n\nFor the v/h lamp, we want assistance based on the area the lamp serves. Nearby light, presence and repeated use of the switch may support a useful decision there. They should not become claims about the whole home.\n\nA practical design exercise is to keep the readings at the lamp the same while changing what happens in another room. If the proposed behavior depends on knowing the difference, the available inputs do not support it.\n\nBefore adding more sensors around the house, we should narrow the behavior to something the lamp can do reliably on its own.\n\nOur lamp is in development. No physical prototype has been built, and the sensing and behavior still need validation.",
+    "date": "2026-12-09",
+    "format": "text",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7536430726766845952/",
+    "media": [],
+    "publishedAt": "2026-12-09T14:05:05.011Z"
+  },
+  {
     "id": "2026-12-07-dark-when-off",
     "slug": "2026-12-07-dark-when-off",
     "title": "Dark when switched off",
