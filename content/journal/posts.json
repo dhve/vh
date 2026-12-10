@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026-12-10-find-by-touch",
+    "slug": "2026-12-10-find-by-touch",
+    "title": "Find the switch by touch",
+    "body": "The switch should be easy to find before the light is on.\n\nFor the v/h lamp, the on/off control should be recognizable by touch as well as sight. The surrounding surface should help a hand find it, without making the owner search for a small printed symbol.\n\nWe would start with an unpowered control mockup in a dark room. Ask someone who has not seen it to find the switch from a normal seated position. Record time spent searching, unintended presses and whether they need to turn on another light.\n\nFinding and pressing need separate checks. A tactile edge is useful only if someone can locate it without changing the light by accident.\n\nLearning should reduce trips to the switch. The switch still has to work when learning has nothing to add.\n\nNo physical prototype has been built yet. The drawing is an illustrative control study, not a final product design or a tested result.",
+    "date": "2026-12-10",
+    "format": "image",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7536802201160269824/",
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-12-10-find-by-touch/2026-12-10-find-by-touch.png",
+        "alt": "A charcoal v/h poster with ivory text reading Find the switch by touch. An illustrative side section shows a raised control on a flat surface. A red line points to its curved edge, labeled An edge to feel. Supporting text reads Locate it without looking. Press it deliberately. The footer says Control study. No physical prototype yet."
+      }
+    ],
+    "publishedAt": "2026-12-10T14:41:09.931Z"
+  },
+  {
     "id": "2026-12-09-local-context",
     "slug": "2026-12-09-local-context",
     "title": "The limits of a local light reading",
