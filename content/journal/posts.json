@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-12-11-what-green-means",
+    "slug": "2026-12-11-what-green-means",
+    "title": "What a green indicator means",
+    "body": "A green light should not be shorthand for “the air is safe.”\n\nAs a design example, a lamp could indicate whether its carbon dioxide reading is within a stated range. That says something about one measured gas. It does not describe every pollutant in the room.\n\nThe EPA explains that low-cost air monitors measure only the pollutants or conditions their sensors are designed to detect. They cannot give a complete picture of indoor air quality.\n\nFor the room feedback we are exploring at v/h, the design work starts with that limit. Name the measurement beside the signal. Explain what each state means, on the object, without requiring an app or relying on colour alone.\n\nThen check the interpretation: show someone the indicator and ask what they think it tells them. If they read a limited measurement as a verdict on the whole room, the signal needs work.\n\nRoom sensing and feedback are still being explored for the lamp. No physical prototype has been built or tested.\n\nSource: U.S. EPA, “Low-Cost Air Pollution Monitors and Indoor Air Quality.”\n\nhttps://www.epa.gov/indoor-air-quality-iaq/low-cost-air-pollution-monitors-and-indoor-air-quality",
+    "date": "2026-12-11",
+    "format": "text",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7537171752192237568/",
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-12-11-what-green-means/2026-12-11-what-green-means-epa-preview.jpg",
+        "alt": "Source preview for the U.S. Environmental Protection Agency: the EPA seal and agency name in white on a green background."
+      }
+    ],
+    "publishedAt": "2026-12-11T15:09:33.174Z",
+    "linkPreview": {
+      "title": "Low–Cost Air Pollution Monitors and Indoor Air Quality | US EPA",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/low-cost-air-pollution-monitors-and-indoor-air-quality"
+    }
+  },
+  {
     "id": "2026-12-10-find-by-touch",
     "slug": "2026-12-10-find-by-touch",
     "title": "Find the switch by touch",
