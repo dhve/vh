@@ -62,4 +62,8 @@ The v/h name, logo, copy, and images remain subject to their owners' rights. Thi
 
 The lamp concept is at `/lamp/`, with a clean `/lamp/film/` section URL and `/privacy/` notice. Edit `preorder.html`, `preorder.css` and `preorder.js`, then run the normal build. `/preorder/` redirects to `/lamp/` for old links. The page describes development requirements, not a shipping product, and takes no orders or payments.
 
-The signup service deploys separately from GitHub Pages. See [the Worker instructions](workers/preorder/README.md) and [release checks](docs/preorder-launch-checklist.md). Tests require Node.js 22.13 or newer. Team portraits in `assets/team/` are the current LinkedIn photos selected for publication by v/h, with profile links beside each biography.
+The signup service deploys separately from GitHub Pages. See [the Worker instructions](workers/preorder/README.md) and [release checks](docs/preorder-launch-checklist.md). Tests require Node.js 22.13 or newer.
+
+## Team page
+
+The Team page is temporarily unpublished. Both `/team/` and `/team.html` send visitors to the homepage. The privacy page still uses `team.css`. To restore the profiles and portraits, revert the commit that unpublished the page, then run `npm run build` and `npm test` so the current journal also gets the Team link.

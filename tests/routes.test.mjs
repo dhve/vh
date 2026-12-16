@@ -70,17 +70,23 @@ test('nested static entries resolve styles, fonts and home links at the site roo
   assert.match(file, /href="https:\/\/vh\.do\/philosophy\/"/);
 });
 
-test('the team page has a clean URL', () => {
-  const route = resolveRoute(new URL('/team/', origin), new URL(origin));
-  assert.equal(route.page, 'team');
-  assert.equal(route.target, 'top');
-  assert.equal(route.url.pathname, '/team/');
+test('the unpublished team page stays out of navigation and the sitemap', async () => {
+  assert.equal(resolveRoute(new URL('/team/', origin), new URL(origin)), null);
+  for (const file of ['index.html', 'philosophy.html', 'preorder.html', 'studio.html', 'privacy.html', 'journal/index.html', 'sitemap.xml']) {
+    const content = await readFile(new URL(`../${file}`, import.meta.url), 'utf8');
+    assert.doesNotMatch(content, /(?:href="|<loc>)(?:https:\/\/vh\.do)?\/?team(?:\/|\.html|")/, file);
+  }
 });
 
-// Guard: the team page ships with placeholders until all three people are confirmed.
-test('the team page has no unconfirmed placeholders', async () => {
-  const html = await readFile(new URL('../team.html', import.meta.url), 'utf8');
-  assert.doesNotMatch(html, /TBC|NEEDED/, 'Replace every [ROLE NEEDED] placeholder in team.html before publishing');
+test('old team bookmarks go home without serving member profiles', async () => {
+  for (const file of ['team.html', 'team/index.html']) {
+    const html = await readFile(new URL(`../${file}`, import.meta.url), 'utf8');
+    const redirect = html.match(/http-equiv="refresh" content="0;url=([^"]+)"/);
+    assert.ok(redirect, file);
+    assert.equal(new URL(redirect[1], origin + 'vh/' + file).href, origin + 'vh/');
+    assert.match(html, /name="robots" content="noindex"/);
+    assert.doesNotMatch(html, /team-person|assets\/team\/|mailto:|linkedin\.com\/in\//);
+  }
 });
 
 test('the pre-order and privacy pages have clean URLs', () => {
