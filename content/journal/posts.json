@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-18-five-minutes-unplugged",
+    "slug": "2026-12-18-five-minutes-unplugged",
+    "title": "Five minutes unplugged",
+    "body": "Did you move the lamp, or did you just need the outlet for the vacuum?\n\nEither way, the lamp spent five minutes unplugged.\n\nImagine you usually switch off the lamp beside your reading chair at ten and go to bed. We'd like to try two versions of that evening with the v/h lamp.\n\nIn one, you plug it back in by the chair after vacuuming. At ten you go to bed and leave the light on. Once the room has been empty for a while, can the lamp still switch itself off without learning your routine all over again?\n\nIn the other, you move it to your desk. At ten you're halfway through a sentence. The light should stay on.\n\nA timer could pass the first test. A lamp that never switches itself off could pass the second.\n\nWe'd count the trips back to switch off a forgotten light and the interruptions to turn it back on. Saving you a walk in one room shouldn't cost you your place on the page in another.\n\nThe v/h lamp is in development. We haven't built a physical prototype yet.",
+    "date": "2026-12-18",
+    "format": "document",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539684096013275136/",
+    "media": [
+      {
+        "kind": "document",
+        "src": "assets/journal/2026-12-18-five-minutes-unplugged/2026-12-18-five-minutes-unplugged.pdf",
+        "alt": "A plug with a red cord, an empty reading chair beside an unlit lamp, and a lamp lighting an open book on a desk. Two proposed tests compare the same five minutes without power. No physical prototype has been built.",
+        "pages": [
+          {
+            "src": "assets/journal/2026-12-18-five-minutes-unplugged/2026-12-18-five-minutes-unplugged-1.jpg",
+            "alt": "Five minutes unplugged. Page 1 of 3. A lamp design study Five minutes unplugged. Did you move the lamp, or did you just need the outlet for the vacuum? Proposed tests. No physical prototype yet. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-18-five-minutes-unplugged/2026-12-18-five-minutes-unplugged-2.jpg",
+            "alt": "Five minutes unplugged. Page 2 of 3. Five minutes unplugged Back by the chair You go to bed at ten. The room stays empty. Can the lamp turn itself off without learning your routine again? Proposed test. No physical prototype yet. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-18-five-minutes-unplugged/2026-12-18-five-minutes-unplugged-3.jpg",
+            "alt": "Five minutes unplugged. Page 3 of 3. Five minutes unplugged Over to the desk At ten you are halfway through a sentence. The light should stay on while you finish writing. Proposed test. No physical prototype yet. vh.do"
+          }
+        ]
+      }
+    ],
+    "publishedAt": "2026-12-18T13:32:49.046Z"
+  },
+  {
     "id": "2026-12-11-what-green-means",
     "slug": "2026-12-11-what-green-means",
     "title": "What a green indicator means",
