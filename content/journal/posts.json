@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026-12-21-what-zero-weighs",
+    "slug": "2026-12-21-what-zero-weighs",
+    "title": "What does zero weigh?",
+    "body": "Why write the weight of an empty mixing bowl on a note inside your cupboard?\n\nImagine you need 200 g of flour. You put the bowl on the scale, press Tare and start pouring. The bag runs out. By the time you find another one, the scale has switched off.\n\nLift the bowl, turn the scale back on at zero and put the bowl back. It reads 600 g. The note says the bowl weighs 420 g. You have 180 g of flour and need 20 g more.\n\nThe scale measured those same 420 g when you pressed Tare.\n\nHere's how we'd turn the note into a design exercise at v/h. Keep the empty bowl's weight in memory through a short pause. With the bowl still in place, take a fresh reading when the display wakes up and subtract 420 g.\n\nTo test it, leave 180 g of flour in the bowl. Add the last 20 g while the display is dark. It should wake up showing 200 g. If it shows 180 g, it remembered the wrong number.",
+    "date": "2026-12-21",
+    "format": "image",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7540843034234630144/",
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-12-21-what-zero-weighs/2026-12-21-what-zero-weighs.png",
+        "alt": "A v/h design exercise asks, \"What does zero weigh?\" An empty red mixing bowl sits on a charcoal kitchen scale. The display reads 0 g beside the Tare button. The caption says, \"The empty bowl weighs 420 g.\""
+      }
+    ],
+    "publishedAt": "2026-12-21T18:18:02.271Z"
+  },
+  {
     "id": "2026-12-19-one-request-ends",
     "slug": "2026-12-19-one-request-ends",
     "title": "Where one request ends",
