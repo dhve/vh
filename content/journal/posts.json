@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-12-22-a-moment-too-late",
+    "slug": "2026-12-22-a-moment-too-late",
+    "title": "A moment too late",
+    "body": "A lamp can guess right and still make you press the switch twice.\n\nImagine sitting down to read. You put your book aside and reach for the lamp. Just before your finger lands, the light comes on by itself. Your press turns it off again. So you press a second time.\n\nNow replay that last second. You see the light come on and pull your hand back in time.\n\nIf we counted only button presses, we'd call that a success. You still had to put the book down.\n\nHere's a test we'd like to run with the v/h lamp. Keep the same chair, book and switch. On some evenings, let the lamp turn itself on when it expects you'll want light. On others, leave it entirely up to you.\n\nWe'd count how often you could open the book and start reading without reaching for the switch. We'd also watch for a habit the lamp itself might teach you.\n\nDo you start waiting in the dark to see if it will come on?\n\nThe v/h lamp is in development. We haven't built a physical prototype yet.",
+    "date": "2026-12-22",
+    "format": "document",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541186413292269569/",
+    "media": [
+      {
+        "kind": "document",
+        "src": "assets/journal/2026-12-22-a-moment-too-late/2026-12-22-a-moment-too-late.pdf",
+        "alt": "Four illustrations show a hand reaching for a lamp switch. The light comes on just before the press, which turns it off again. In another ending, the reader stops short but still puts the book down. This is a design study. No physical prototype has been built.",
+        "pages": [
+          {
+            "src": "assets/journal/2026-12-22-a-moment-too-late/2026-12-22-a-moment-too-late-1.jpg",
+            "alt": "A moment too late. Page 1 of 4. A lamp design study You reach for the switch. You sit down to read and put your book aside to turn on the lamp. Design study. No physical prototype yet. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-22-a-moment-too-late/2026-12-22-a-moment-too-late-2.jpg",
+            "alt": "A moment too late. Page 2 of 4. A moment too late The lamp gets there first. The light comes on by itself just before your finger lands. Design study. No physical prototype yet. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-22-a-moment-too-late/2026-12-22-a-moment-too-late-3.jpg",
+            "alt": "A moment too late. Page 3 of 4. A moment too late You turn it off again. Your first press leaves you in the dark. Now you need a second one. Design study. No physical prototype yet. vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-22-a-moment-too-late/2026-12-22-a-moment-too-late-4.jpg",
+            "alt": "A moment too late. Page 4 of 4. Another ending What if you stop short? You pull your hand back in time. You still had to put the book down. Design study. No physical prototype yet. vh.do"
+          }
+        ]
+      }
+    ],
+    "publishedAt": "2026-12-22T17:02:44.473Z"
+  },
+  {
     "id": "2026-12-21-what-zero-weighs",
     "slug": "2026-12-21-what-zero-weighs",
     "title": "What does zero weigh?",
