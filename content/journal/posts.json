@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026-12-24-which-lamp-goes-first",
+    "slug": "2026-12-24-which-lamp-goes-first",
+    "title": "Which lamp goes first?",
+    "body": "Two lamps could keep each other on all night without exchanging a single message.\n\nImagine giving the lamp by the sofa and the one on the desk the same instruction.\n\n“Turn off when all the other lights are out.”\n\nYou switch off the ceiling light and go to bed. The desk lamp still lights up the sofa. The lamp by the sofa still lights up the desk.\n\nWhich lamp goes first?\n\nHere’s a test we’d like to run with the v/h lamp. Put two in the same room and use them for a few evenings without pairing them or setting a schedule.\n\nOne night, everyone heads to bed at the usual time. Once the room has been empty for a while, both lamps should go out, in either order.\n\nThe next night, someone stays on the sofa to finish a chapter. When the desk lamp goes out, the light on the book should stay steady.\n\nThen we’d swap in an ordinary desk lamp and leave it on both nights. The lamp by the sofa should make the same two choices.\n\nThe v/h lamp is in development. We haven’t built a physical prototype yet.",
+    "date": "2026-12-24",
+    "format": "image",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:share:7541924475903172608/",
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-12-24-which-lamp-goes-first/2026-12-24-which-lamp-goes-first.png",
+        "alt": "A v/h lamp design study asks, “Which lamp goes first?” Two red table lamps cast overlapping beams of ivory light on a charcoal background. Both follow the rule “Turn off when all the other lights are out.” Proposed test. No physical prototype yet."
+      }
+    ],
+    "publishedAt": "2026-12-24T17:55:21.361Z"
+  },
+  {
     "id": "2026-12-23-the-second-slice",
     "slug": "2026-12-23-the-second-slice",
     "title": "The second slice",
