@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-12-25-when-do-the-rolls-go-in",
+    "slug": "2026-12-25-when-do-the-rolls-go-in",
+    "title": "When do the rolls go in?",
+    "body": "Five more minutes for the potatoes shouldn't mean five more minutes for the rolls.\n\nImagine you want both trays out of the oven at six. The potatoes need 40 minutes and the rolls need the last 12. You set a reminder for 5:48.\n\nAt 5:40 you check the potatoes and give them five more minutes. Now you have to remember to change the reminder, too.\n\nFor a design exercise at v/h, we'd give a kitchen timer a sliding tab.\n\nTurn the dial to 40 when the potatoes go in. Slide a tab to 12. The timer should chime when there are 12 minutes left. Give the potatoes five extra minutes and the chime moves to 5:53 on its own.\n\nPress the tab when you put the rolls in. They get their own 12 minutes, even if you turn the dial again.\n\nWe'd test the timer by answering the chime two minutes late. Put the rolls in at 5:55 and press the tab.\n\nAt 6:05, when the timer rings for the potatoes, it should still show two minutes for the rolls.",
+    "date": "2026-12-25",
+    "format": "document",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542228012323401728/",
+    "media": [
+      {
+        "kind": "document",
+        "src": "assets/journal/2026-12-25-when-do-the-rolls-go-in/2026-12-25-when-do-the-rolls-go-in.pdf",
+        "alt": "A kitchen timer design exercise in four pages. A tab set at 12 minutes moves the reminder from 5:48 to 5:53 when the potatoes need five extra minutes. Pressing the tab at 5:55 gives the rolls until 6:07, two minutes after the potatoes.",
+        "pages": [
+          {
+            "src": "assets/journal/2026-12-25-when-do-the-rolls-go-in/2026-12-25-when-do-the-rolls-go-in-1.jpg",
+            "alt": "When do the rolls go in?. Page 1 of 4. Kitchen timer When do the rolls go in? You want both trays out at six. The rolls need 12 minutes. A design exercise vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-25-when-do-the-rolls-go-in/2026-12-25-when-do-the-rolls-go-in-2.jpg",
+            "alt": "When do the rolls go in?. Page 2 of 4. Kitchen timer Start with the potatoes. 0 12 40 min At 5:20, set the dial for 40 minutes. Slide the tab to 12 for a chime at 5:48. A design exercise vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-25-when-do-the-rolls-go-in/2026-12-25-when-do-the-rolls-go-in-3.jpg",
+            "alt": "When do the rolls go in?. Page 3 of 4. Kitchen timer Give the potatoes five more minutes. Chime 5:48 5:53 The tab stays at 12. The reminder moves five minutes later. A design exercise vh.do"
+          },
+          {
+            "src": "assets/journal/2026-12-25-when-do-the-rolls-go-in/2026-12-25-when-do-the-rolls-go-in-4.jpg",
+            "alt": "When do the rolls go in?. Page 4 of 4. Kitchen timer The rolls go in at 5:55. Potatoes 6:05 Rolls 6:07 Press the tab as the tray goes in. The rolls get 12 minutes from the press. A design exercise vh.do"
+          }
+        ]
+      }
+    ],
+    "publishedAt": "2026-12-25T14:01:30.414Z"
+  },
+  {
     "id": "2026-12-24-which-lamp-goes-first",
     "slug": "2026-12-24-which-lamp-goes-first",
     "title": "Which lamp goes first?",
