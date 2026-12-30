@@ -33,12 +33,13 @@ test('imports only verified public posts, uses LA dates, and excludes private le
 });
 
 test('retains all attachments and video posters without duplicating file/assets aliases', async t => {
-  const root = await fixture(t, [post({ format: 'image', file: 'one.png', assets: ['one.png', 'two.jpg'], alt: 'A clear diagram' }), post({ key: 'film', format: 'video', url: 'https://www.linkedin.com/feed/update/urn:li:share:234567/', assets: ['film.mp4'], thumbnail: 'cover.jpg', localDate: '2026-10-20' })]);
+  const root = await fixture(t, [post({ format: 'image', file: 'one.png', assets: ['one.png', 'two.jpg'], alt: 'A clear diagram', assetAlts: { 'two.jpg': 'The same diagram after the action' } }), post({ key: 'film', format: 'video', url: 'https://www.linkedin.com/feed/update/urn:li:share:234567/', assets: ['film.mp4'], thumbnail: 'cover.jpg', localDate: '2026-10-20' })]);
   for (const name of ['one.png', 'two.jpg', 'film.mp4', 'cover.jpg']) await writeFile(join(root, 'source-assets', name), `fixture:${name}`);
   assert.equal(sync(root).status, 0);
   const posts = JSON.parse(await readFile(join(root, 'content/journal/posts.json'), 'utf8'));
   const images = posts.find(p => p.slug === 'clear-result').media;
   assert.equal(images.length, 2);
+  assert.deepEqual(images.map(image => image.alt), ['A clear diagram', 'The same diagram after the action']);
   for (const media of images) assert.equal(await readFile(join(root, media.src), 'utf8'), `fixture:${media.src.split('/').at(-1)}`);
   assert.ok(posts.find(p => p.slug === 'film').media[0].poster.endsWith('cover.jpg'));
 });

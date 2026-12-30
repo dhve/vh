@@ -57,7 +57,9 @@ for (const entry of verified) {
     const extension = extname(name).toLowerCase();
     const kind = extension === '.pdf' ? 'document' : ['.mp4', '.webm'].includes(extension) ? 'video' : ['.png', '.jpg', '.jpeg', '.webp'].includes(extension) ? 'image' : null;
     if (!kind) throw new Error(`Unsupported attachment: ${name}`);
-    const media = { kind, src: `assets/journal/${entry.key}/${name}`, alt: entry.alt || entry.title };
+    const attachmentAlt = entry.assetAlts?.[name];
+    const alt = (typeof attachmentAlt === 'string' && attachmentAlt.trim()) || entry.alt || entry.title;
+    const media = { kind, src: `assets/journal/${entry.key}/${name}`, alt };
     if (kind === 'video' && entry.thumbnail) {
       const thumbnail = inputPath(entry.thumbnail);
       await requireFile(thumbnail);

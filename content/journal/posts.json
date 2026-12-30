@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-30-enough-tape-for-one-label",
+    "slug": "2026-12-30-enough-tape-for-one-label",
+    "title": "Enough tape for one label?",
+    "body": "Six centimeters of tape can be too short for a five-centimeter label.\n\nImagine a label maker that needs a centimeter of blank tape at each end to feed and cut a label. A five-centimeter label needs seven centimeters from the roll. A display that says “6 cm left” leaves you to work out whether to press Print.\n\nIn a design exercise at v/h, we'd use the space available for the label itself. In this example, the screen would say “Up to 4 cm” before any tape moves. You could shorten the label or change the roll. The device should keep your text and let you make that choice.\n\nWe'd test it with two requests on the same nearly empty roll. The four-centimeter label should print and cut. The five-centimeter one should show the limit without using tape.\n\nIf the machine can measure how much tape is left, it can do the subtraction. The person at the counter should get an answer they can act on.",
+    "date": "2026-12-30",
+    "format": "image",
+    "sourceURL": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544076129041534976/",
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-12-30-enough-tape-for-one-label/2026-12-30-enough-tape-for-one-label-slide-1.png",
+        "alt": "Enough tape for one label? A red strip shows 6 cm of tape left against a line labeled 7 cm needed. You ask for a 5 cm label."
+      },
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-12-30-enough-tape-for-one-label/2026-12-30-enough-tape-for-one-label-slide-2.png",
+        "alt": "The cut takes tape, too. A 5 cm printed label sits between two 1 cm blanks. In this example, printing and cutting the label uses 7 cm from the roll."
+      },
+      {
+        "kind": "image",
+        "src": "assets/journal/2026-12-30-enough-tape-for-one-label/2026-12-30-enough-tape-for-one-label-slide-3.png",
+        "alt": "Show what will fit. The example display reads “Printable length. Up to 4 cm.” The page calls for showing the limit before feeding tape and keeping the text available to edit."
+      }
+    ],
+    "publishedAt": "2026-12-30T16:25:01.635Z"
+  },
+  {
     "id": "2026-12-29-under-the-plate",
     "slug": "2026-12-29-under-the-plate",
     "title": "Under the plate",
